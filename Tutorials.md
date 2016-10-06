@@ -1,1 +1,33 @@
-Register to tutorial sessions by adding your name on the lists
+### Sign Up For Tutorials
+
+The tutorials at PyCon Canada have a limited capacity of up to 50 people. If you're interested in attending one of the PyCon Canada tutorials, **please sign-up in advance below**. Note that you must already have a ticket to [PyCon Canada 2015](https://2015.pycon.ca/) to attend.
+
+We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
+
+
+## Find the main story in your data with pandas
+### Roberto Rocha
+### Saturday November 12th, 11:10am
+pandas is a powerful data analysis library that can quickly churn insights from datasets, even massive ones. Learn how to get started quickly and see statistical summaries and pivot tables. We'll also see how easy it is to group data by categories and whip up quick exploratory charts so you can see what your data looks like.
+
+## They're names, not variables!
+### Stuart Williams
+### Saturday November 12th, 2:20pm
+Names in Python probably cause more subtle confusion than any other feature. Sometimes it's because people think they work just like variables in other languages. Often it's because people don't understand how exactly they work.
+
+This tutorial, targeted at beginner and intermediate Python developers, will focus on how names and namespaces work in all the major language features that change them.
+
+## Making games
+### Piper Thunstrom
+### Saturday November 12th, 4:00pm
+A high level overview of the concepts you need to build your first 2D games: from your first while true: through deciding on a design pattern for your first engine.
+
+## From gigabytes to petabytes and beyond with PySpark
+### Mike Sukmanowsky
+### Sunday November 13th, 11:50am
+Imagine writing a Python program that could just as easily process a few gigabytes of data locally or hundreds of petabytes in a distributed cluster without changing a single line of code? Too good to be true? It isn't, it's PySpark! In this tutorial we'll learn how to write PySpark that perform basic analysis and fancy machine learning and can run on your computer or thousands of servers.
+
+## Building a real-time image classification web app with Python and MLDB.ai
+### François Maillet
+### Sunday November 13th, 15:40am
+In this tutorial, we will build a real-time machine learning web app using Python and MLDB.ai. We will use MLDB's Tensorflow integration to use a deep learning model to embed images in a high dimensional conceptual space, and use that representation as features to do transfer learning. This will allow us to build a real-time image classification endpoint.
