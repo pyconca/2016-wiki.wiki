@@ -1,0 +1,1 @@
+Register to tutorial sessions by adding your name on the lists
