@@ -10,6 +10,7 @@ We will also be using this list to send out any tutorial requirements (things th
 pandas is a powerful data analysis library that can quickly churn insights from datasets, even massive ones. Learn how to get started quickly and see statistical summaries and pivot tables. We'll also see how easy it is to group data by categories and whip up quick exploratory charts so you can see what your data looks like.
 ### Software requirements:
 ### Add your name here:
+Haris Bin Zahid
 ## They're names, not variables!
 ### Stuart Williams
 ### Saturday November 12th, 2:20pm
@@ -30,6 +31,7 @@ A high level overview of the concepts you need to build your first 2D games: fro
 Imagine writing a Python program that could just as easily process a few gigabytes of data locally or hundreds of petabytes in a distributed cluster without changing a single line of code? Too good to be true? It isn't, it's PySpark! In this tutorial we'll learn how to write PySpark that perform basic analysis and fancy machine learning and can run on your computer or thousands of servers.
 ### Software requirements:
 ### Add your name here:
+Haris Bin Zahid
 ## Building a real-time image classification web app with Python and MLDB.ai
 ### François Maillet
 ### Sunday November 13th, 15:40am
