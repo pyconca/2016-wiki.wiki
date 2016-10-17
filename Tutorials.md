@@ -4,6 +4,8 @@ The tutorials at PyCon Canada have a limited capacity of up to 50 people. If you
 
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
 
+---
+
 ## Find the main story in your data with pandas
 
 ### Roberto Rocha
