@@ -6,7 +6,7 @@ We will also be using this list to send out any tutorial requirements (things th
 
 ---
 
-## Find the main story in your data with pandas
+## [Find the main story in your data with pandas](https://2016.pycon.ca/en/schedule/019-roberto-rocha/)
 
 ### Roberto Rocha
 
@@ -22,7 +22,7 @@ pandas is a powerful data analysis library that can quickly churn insights from 
 
 ---
 
-## They're names, not variables!
+## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
 
 ### Stuart Williams
 
@@ -40,7 +40,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 
 ---
 
-## Making games
+## [Making games](https://2016.pycon.ca/en/schedule/038-piper-thunstrom/)
 
 ### Piper Thunstrom
 
@@ -56,7 +56,7 @@ A high level overview of the concepts you need to build your first 2D games: fro
 
 ---
 
-## From gigabytes to petabytes and beyond with PySpark
+## [From gigabytes to petabytes and beyond with PySpark](https://2016.pycon.ca/en/schedule/096-mike-sukmanowsky/)
 
 ### Mike Sukmanowsky
 
@@ -74,7 +74,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 
 ---
 
-## Building a real-time image classification web app with Python and MLDB.ai
+## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
 
 ### François Maillet
 
