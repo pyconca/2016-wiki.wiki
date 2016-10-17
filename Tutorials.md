@@ -11,6 +11,7 @@ pandas is a powerful data analysis library that can quickly churn insights from 
 ### Software requirements:
 ### Add your name here:
 Haris Bin Zahid
+Darrell Aucoin
 ## They're names, not variables!
 ### Stuart Williams
 ### Saturday November 12th, 2:20pm
@@ -32,7 +33,10 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 ### Software requirements:
 ### Add your name here:
 Haris Bin Zahid
+Darrell Aucoin
 ## Building a real-time image classification web app with Python and MLDB.ai
 ### François Maillet
 ### Sunday November 13th, 15:40am
 In this tutorial, we will build a real-time machine learning web app using Python and MLDB.ai. We will use MLDB's Tensorflow integration to use a deep learning model to embed images in a high dimensional conceptual space, and use that representation as features to do transfer learning. This will allow us to build a real-time image classification endpoint.
+### Add your name here:
+Darrell Aucoin
