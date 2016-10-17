@@ -20,12 +20,14 @@ Names in Python probably cause more subtle confusion than any other feature. Som
 This tutorial, targeted at beginner and intermediate Python developers, will focus on how names and namespaces work in all the major language features that change them.
 ### Software requirements:
 ### Add your name here:
+Vince Lau
 ## Making games
 ### Piper Thunstrom
 ### Saturday November 12th, 4:00pm
 A high level overview of the concepts you need to build your first 2D games: from your first while true: through deciding on a design pattern for your first engine.
 ### Software requirements:
-### Add your name here: Vince Lau
+### Add your name here: 
+Vince Lau
 ## From gigabytes to petabytes and beyond with PySpark
 ### Mike Sukmanowsky
 ### Sunday November 13th, 11:50am
