@@ -35,7 +35,7 @@ Vince Lau
 Imagine writing a Python program that could just as easily process a few gigabytes of data locally or hundreds of petabytes in a distributed cluster without changing a single line of code? Too good to be true? It isn't, it's PySpark! In this tutorial we'll learn how to write PySpark that perform basic analysis and fancy machine learning and can run on your computer or thousands of servers.
 ### Software requirements:
 ### Add your name here:
-Haris Bin Zahid
+Haris Bin Zahid, Vince Lau
 
 Darrell Aucoin
 ## Building a real-time image classification web app with Python and MLDB.ai
