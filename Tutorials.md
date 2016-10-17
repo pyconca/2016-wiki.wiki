@@ -11,6 +11,7 @@ pandas is a powerful data analysis library that can quickly churn insights from 
 ### Software requirements:
 ### Add your name here:
 Haris Bin Zahid
+
 Darrell Aucoin
 ## They're names, not variables!
 ### Stuart Williams
@@ -35,6 +36,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 ### Software requirements:
 ### Add your name here:
 Haris Bin Zahid
+
 Darrell Aucoin
 ## Building a real-time image classification web app with Python and MLDB.ai
 ### François Maillet
