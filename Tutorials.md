@@ -16,6 +16,8 @@ pandas is a powerful data analysis library that can quickly churn insights from 
 
 ### Software requirements:
 
+To follow along, attendees will require a laptop with pandas, numpy, matplotlib and Jupyter packages pre-installed. Roberto recommends the [Anaconda data science platform](https://www.continuum.io/downloads) which provides an easy, cross-platform installation of all of these tools.
+
 ### Add your name here:
 * Haris Bin Zahid
 * Darrell Aucoin
@@ -46,7 +48,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 
 ### Saturday November 12th, 4:00pm
 
-A high level overview of the concepts you need to build your first 2D games: from your first while true: through deciding on a design pattern for your first engine.
+A high level overview of the concepts you need to build your first 2D games: from your first `while true:` through deciding on a design pattern for your first engine.
 
 ### Software requirements:
 
