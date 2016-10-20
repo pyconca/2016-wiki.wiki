@@ -4,7 +4,15 @@ PyCon Canada Development Sprints is a day of intensive learning and development 
 
 PyCon Canada provides the space and infrastructure (network, power, tables & chairs); you bring your skills, humanity, and brainpower (oh! and don't forget your computer).
 
-Enter your sprint here:
+### Directions
+
+Code sprints will be held on the 6th floor of The Ryerson Digital Media Zone, located at 10 Dundas Street East (one block east of the PyCon venue, on the north east corner of Yonge and Dundas).
+
+From the ground floor, get to the 6th floor using the elevators to the right of the Starbucks, or from the fourth floor take the elevators inside the entrance to Spring Sushi (and across from the Cineplex theater entrance).
+
+Sprints will be in room 631, and there will be obvious signage once you get off the elevators.
+
+### Enter your sprint here:
 
 * include links to your project
 * include project contact information
