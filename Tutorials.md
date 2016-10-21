@@ -21,6 +21,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 ### Add your name here:
 * Haris Bin Zahid
 * Darrell Aucoin
+* Melanie Maddix
 
 ---
 
@@ -39,6 +40,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 ### Add your name here:
 
 * Vince Lau
+* Melanie Maddix
 
 ---
 
@@ -57,6 +59,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Haris Bin Zahid
 * Vince Lau
 * Darrell Aucoin
+* Melanie Maddix
 
 ---
 
