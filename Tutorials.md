@@ -23,6 +23,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Darrell Aucoin
 * Melanie Maddix
 * Peter Schwanke
+* Josh Morel
 
 ---
 
@@ -63,6 +64,8 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Darrell Aucoin
 * Melanie Maddix
 * Peter Schwanke
+* Josh Morel
+
 
 ---
 
@@ -78,3 +81,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 
 * Darrell Aucoin
 * Myles Braithwaite
+* Josh Morel
