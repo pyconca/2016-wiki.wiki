@@ -44,6 +44,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Vince Lau
 * Melanie Maddix
 * Peter Schwanke
+* Mary McDonald
 
 ---
 
@@ -65,6 +66,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Melanie Maddix
 * Peter Schwanke
 * Josh Morel
+* Mary McDonald
 
 
 ---
