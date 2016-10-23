@@ -84,3 +84,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Darrell Aucoin
 * Myles Braithwaite
 * Josh Morel
+* Vince Lau
