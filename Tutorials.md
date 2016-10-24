@@ -45,6 +45,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Melanie Maddix
 * Peter Schwanke
 * Mary McDonald
+* Jenny Midwinter
 
 ---
 
@@ -67,6 +68,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Peter Schwanke
 * Josh Morel
 * Mary McDonald
+* Jenny Midwinter
 
 
 ---
@@ -85,3 +87,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Myles Braithwaite
 * Josh Morel
 * Vince Lau
+* Jenny Midwinter
