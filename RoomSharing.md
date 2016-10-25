@@ -12,7 +12,7 @@ Caution: Room sharing arrangements are the responsibilities of the individual pa
 
 ## I have a room, couch, or floor
 
-Remember that there will be sprints on the 12th and 13th, and even if you are not attending, sprinters might appreciate your couch.
+Remember that there will be sprints on Nov. 14th and 15th, and even if you are not attending, sprinters might appreciate your couch.
 
 * (example) Nov. 11th - 13th, 123 Fake Street (15 minutes by public transit), Jane Doe <janedoe@example.com>, 1 couch and some floor space, we have cats.
 
