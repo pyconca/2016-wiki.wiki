@@ -24,6 +24,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Melanie Maddix
 * Peter Schwanke
 * Josh Morel
+* Rick Oliva
 
 ---
 
@@ -47,6 +48,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Mary McDonald
 * Jenny Midwinter
 * Riegie Jeyaranchen
+* Rick Oliva
 
 ---
 
@@ -71,6 +73,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Mary McDonald
 * Jenny Midwinter
 * Riegie Jeyaranchen
+* Rick Oliva
 
 
 ---
@@ -91,3 +94,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Vince Lau
 * Jenny Midwinter
 * Riegie Jeyaranchen
+* Rick Oliva
