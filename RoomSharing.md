@@ -19,3 +19,4 @@ Remember that there will be sprints on Nov. 14th and 15th, and even if you are n
 ## I want a room, couch, or floor
 
 * (example) Nov. 12th - 14th, John Doe <johndoe@example.com>, willing to split a hotel room, no dogs.
+*Nov. 11th - 13th, Beth Hak <bethahak@gmail.com>, willing to split a hotel room or an AirBnB, non-smokers, pets are OK.
