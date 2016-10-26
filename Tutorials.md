@@ -26,6 +26,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Josh Morel
 * Rick Oliva
 * Atul Bhardwaj
+* Sai Wai Maung
 
 ---
 
@@ -77,6 +78,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Riegie Jeyaranchen
 * Rick Oliva
 * Atul Bhardwaj
+* Sai Wai Maung
 
 
 ---
@@ -99,3 +101,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Riegie Jeyaranchen
 * Rick Oliva
 * Atul Bhardwaj
+* Sai Wai Maung
