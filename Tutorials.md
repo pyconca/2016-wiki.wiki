@@ -53,6 +53,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Rick Oliva
 * Atul Bhardwaj
 * Gary Tam
+* Sai Wai Maung
 
 ---
 
