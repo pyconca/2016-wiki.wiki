@@ -27,6 +27,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Rick Oliva
 * Atul Bhardwaj
 * Sai Wai Maung
+* Maxim Girbu
 
 ---
 
