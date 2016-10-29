@@ -28,6 +28,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Atul Bhardwaj
 * Sai Wai Maung
 * Maxim Girbu
+* Chelsea Ma
 
 ---
 
@@ -54,6 +55,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Rick Oliva
 * Atul Bhardwaj
 * Gary Tam
+* Chelsea Ma
 
 ---
 
@@ -81,7 +83,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Rick Oliva
 * Atul Bhardwaj
 * Sai Wai Maung
-
+* Chelsea Ma
 
 ---
 
@@ -106,3 +108,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Sai Wai Maung
 * Joshua Weissbock
 * Chee Won
+* Chelsea Ma
