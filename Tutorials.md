@@ -29,6 +29,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Sai Wai Maung
 * Maxim Girbu
 * Chelsea Ma
+* Chee Won
 
 ---
 
