@@ -61,6 +61,24 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 
 ---
 
+## __NEW!__ [Introducing security earlier into the SDLC - how to hack your own apps](https://2016.pycon.ca/en/schedule/053-tanya-janca/)
+
+### Tanya Janca
+
+### Saturday November 12th, 4:00pm
+
+Everyone knows that the earlier you fix a bug the cheaper and easier it is, this rings true for security bugs as well. This talk will argue that security needs to start in the development phase, and that the power to find most common security issues needs to be put into the developer's hands.
+
+This talk will include hands on demo of how to find security flaws, how they happen in the first place, and most importantly, how to fix them. If you've written a fast, beautiful application that meets all your requirements but it isn't secure, then it's not the best. This talk will enable you to write the best code possible, by making your code secure.
+
+### Software requirements:
+
+### Add your name here:
+
+* Ryan Wilson-Perkin
+
+---
+
 ## [From gigabytes to petabytes and beyond with PySpark](https://2016.pycon.ca/en/schedule/096-mike-sukmanowsky/)
 
 ### Mike Sukmanowsky
