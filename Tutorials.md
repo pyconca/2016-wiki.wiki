@@ -32,6 +32,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Chee Won
 * Ashley Beattie
 Mark Subryan
+
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
@@ -106,6 +107,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Chelsea Ma
 * Ashley Beattie
 Mark Subryan
+
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
