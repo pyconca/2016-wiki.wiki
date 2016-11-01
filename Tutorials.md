@@ -30,7 +30,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Maxim Girbu
 * Chelsea Ma
 * Chee Won
-* Ashley Beattie
+* Ashley Beattie  
 Mark Subryan
 
 ---
@@ -105,7 +105,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Atul Bhardwaj
 * Sai Wai Maung
 * Chelsea Ma
-* Ashley Beattie
+* Ashley Beattie  
 Mark Subryan
 
 ---
