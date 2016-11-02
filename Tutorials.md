@@ -59,7 +59,6 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Atul Bhardwaj
 * Gary Tam
 * Chelsea Ma
-* Jean-Yves Razafy
 
 ---
 
