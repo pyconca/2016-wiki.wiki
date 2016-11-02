@@ -77,6 +77,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 ### Add your name here:
 
 * Ryan Wilson-Perkin
+* Jean-Yves Razafy
 
 ---
 
