@@ -33,6 +33,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Ashley Beattie  
 * Mark Subryan
 * Dean Wang
+* Ryan Weir
 
 ---
 
