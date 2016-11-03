@@ -112,6 +112,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Ashley Beattie  
 * Mark Subryan
 * Dean Wang
+* Ryan Weir
 
 ---
 
