@@ -79,6 +79,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 
 * Ryan Wilson-Perkin
 * Jean-Yves Razafy
+* Bhaag Marway
 
 ---
 
