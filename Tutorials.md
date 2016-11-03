@@ -110,6 +110,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Ashley Beattie  
 * Mark Subryan
 * Dean Wang
+
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
