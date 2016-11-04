@@ -37,6 +37,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Jia Cheng Hu
 * Bhaag Marway
 * Mustafa S
+* Sophy O
 
 ---
 
