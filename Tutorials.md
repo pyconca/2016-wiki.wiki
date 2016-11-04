@@ -34,7 +34,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Mark Subryan
 * Dean Wang
 * Ryan Weir
-
+* Jia Cheng Hu
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
@@ -61,7 +61,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Atul Bhardwaj
 * Gary Tam
 * Chelsea Ma
-
+* Jia Cheng Hu
 ---
 
 ## __NEW!__ [Introducing security earlier into the SDLC - how to hack your own apps](https://2016.pycon.ca/en/schedule/053-tanya-janca/)
@@ -151,3 +151,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Chee Won
 * Chelsea Ma
 * Ashley Beattie
+* Jia Cheng Hu
