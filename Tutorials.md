@@ -113,8 +113,8 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Mark Subryan
 * Dean Wang
 * Ryan Weir
----
 
+---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
 
 ### Capital One
