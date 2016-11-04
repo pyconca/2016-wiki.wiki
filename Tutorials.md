@@ -35,6 +35,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Dean Wang
 * Ryan Weir
 * Jia Cheng Hu
+
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
