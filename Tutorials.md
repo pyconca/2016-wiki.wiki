@@ -63,6 +63,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Gary Tam
 * Chelsea Ma
 * Jia Cheng Hu
+
 ---
 
 ## __NEW!__ [Introducing security earlier into the SDLC - how to hack your own apps](https://2016.pycon.ca/en/schedule/053-tanya-janca/)
