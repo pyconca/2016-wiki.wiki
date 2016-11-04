@@ -35,6 +35,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Dean Wang
 * Ryan Weir
 * Jia Cheng Hu
+* Bhaag Marway
 
 ---
 
@@ -154,3 +155,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Chelsea Ma
 * Ashley Beattie
 * Jia Cheng Hu
+* Bhaag Marway
