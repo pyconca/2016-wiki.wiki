@@ -39,6 +39,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Mustafa S
 * Sophy O
 * Felix C
+* Sam Bull
 
 ---
 
@@ -87,6 +88,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Ryan Wilson-Perkin
 * Jean-Yves Razafy
 * Bhaag Marway
+* Sam Bull
 
 ---
 
@@ -120,6 +122,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 * Dean Wang
 * Ryan Weir
 * Mustafa S
+* Sam Bull
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -160,3 +163,4 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 * Ashley Beattie
 * Jia Cheng Hu
 * Bhaag Marway
+* Sam Bull
