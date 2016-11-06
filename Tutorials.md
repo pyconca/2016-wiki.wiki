@@ -90,6 +90,8 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Jean-Yves Razafy
 * Bhaag Marway
 * Sam Bull
+* Sai Wai Maung
+* Chelsea Ma
 
 ---
 
@@ -137,6 +139,8 @@ Tesseract is an amazing library for doing Optical Character Recognition on print
 ### Software requirements:
 
 ### Add your name here:
+* Sai Wai Maung
+* Chelsea Ma
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
