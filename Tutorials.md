@@ -141,6 +141,7 @@ Tesseract is an amazing library for doing Optical Character Recognition on print
 ### Add your name here:
 * Sai Wai Maung
 * Chelsea Ma
+
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
