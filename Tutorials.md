@@ -41,6 +41,7 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 * Felix C
 * Sam Bull
 * Joel Babcock
+* Hyuck Won
 
 ---
 
