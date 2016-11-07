@@ -44,7 +44,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Sam Bull
 * Joel Babcock
 * Hyuck Won
-* Raul Samayoa
+* Raul S
 
 ---
 
@@ -174,7 +174,7 @@ Run following command in terminal:
 * Chelsea Ma
 * Umar Ahmed
 * Ibrahim Ahmed
-* Raul Samayoa
+* Raul S
 
 ---
 
