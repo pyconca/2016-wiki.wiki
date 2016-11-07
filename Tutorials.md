@@ -171,6 +171,8 @@ Run following command in terminal:
 ### Add your name here:
 * Sai Wai Maung
 * Chelsea Ma
+* Umar Ahmed
+* Ibrahim Ahmed
 
 ---
 
