@@ -141,6 +141,32 @@ Tesseract is an amazing library for doing Optical Character Recognition on print
 
 ### Software requirements:
 
+To follow along, attendees will require a laptop with Python (>=2.7) and the Python packages Flask and Pillow installed.
+ 
+For OCR below are separate instructions for Mac and PC:
+
+###Mac:
+
+Run following command in terminal: 
+* brew install automake libtool jpeg libtiff libpng leptonica tesseract ghostscript
+* Ensure the following path exists first: /usr/local/Cellar/tesseract/3.04.01_2/share 
+* Add the below line to your .bash_profile: 
+    *export TESSDATA_PREFIX="/usr/local/Cellar/tesseract/3.04.01_2/share"
+* Run “tesseract - v” to ensure that Tesseract installed successfully
+
+###PC:
+
+* Download from here: https://code.google.com/archive/p/pytesser/downloads
+* Extract the .zip file and copy the folder to your \lib\site-packages folder. Most probably, this was located at: C:\Users\UID\AppData\Local\Continuum\Anaconda2\Lib\site-packages
+* If you are having trouble finding this location, you can do the following:
+    * Start python
+    * import site
+    * site.getsitepackages()
+* Rename folder you copied from pytesser.v.1.0 etc to just pytesser
+* Open the folder (pytesser) and add a __init__.py (you can leave it blank)
+* Open pytesser.py and change the path tesseract_exe_name so it points to the location of tesseract.exe (for the above site-packages location, you would use): r'C:\Users\UID\AppData\Local\Continuum\Anaconda2\Lib\site-packages\pytesser\tesseract'
+* You should now be able to run this in python: import pytesser
+
 ### Add your name here:
 * Sai Wai Maung
 * Chelsea Ma
