@@ -133,7 +133,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
 
-### Capital One
+### Capital One- Sourabh Mittal
 
 ### Sunday November 13th, 13:55am
 
