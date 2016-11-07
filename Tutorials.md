@@ -151,7 +151,7 @@ Run following command in terminal:
 * brew install automake libtool jpeg libtiff libpng leptonica tesseract ghostscript
 * Ensure the following path exists first: /usr/local/Cellar/tesseract/3.04.01_2/share 
 * Add the below line to your .bash_profile: 
-    *export TESSDATA_PREFIX="/usr/local/Cellar/tesseract/3.04.01_2/share"
+    * export TESSDATA_PREFIX="/usr/local/Cellar/tesseract/3.04.01_2/share"
 * Run “tesseract - v” to ensure that Tesseract installed successfully
 
 ###PC:
