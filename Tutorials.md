@@ -95,6 +95,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Sam Bull
 * Sai Wai Maung
 * Chelsea Ma
+* Jason Cornell
 
 ---
 
