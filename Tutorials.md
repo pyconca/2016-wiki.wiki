@@ -173,6 +173,7 @@ Run following command in terminal:
 * Chelsea Ma
 * Umar Ahmed
 * Ibrahim Ahmed
+* Raul Samayoa
 
 ---
 
