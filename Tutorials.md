@@ -184,11 +184,11 @@ Run following command in terminal:
 * You should now be able to run this in python: import pytesser
 
 ### Add your name here:
-* Sai Wai Maung
 * Chelsea Ma
-* Umar Ahmed
 * Ibrahim Ahmed
 * Raul S
+* Sai Wai Maung
+* Umar Ahmed
 
 ---
 
@@ -211,20 +211,20 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 
 ### Add your name here:
 
-* Darrell Aucoin
-* Myles Braithwaite
-* Josh Morel
-* Vince Lau
-* Jenny Midwinter
-* Riegie Jeyaranchen
-* Rick Oliva
+* Ashley Beattie
 * Atul Bhardwaj
-* Sai Wai Maung
-* Joshua Weissbock
+* Bhaag Marway
 * Chee Won
 * Chelsea Ma
-* Ashley Beattie
+* Darrell Aucoin
+* Jenny Midwinter
 * Jia Cheng Hu
-* Bhaag Marway
-* Sam Bull
+* Josh Morel
+* Joshua Weissbock
 * Matthew Mirvish
+* Myles Braithwaite
+* Rick Oliva
+* Riegie Jeyaranchen
+* Sai Wai Maung
+* Sam Bull
+* Vince Lau
