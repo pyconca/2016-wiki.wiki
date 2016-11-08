@@ -36,6 +36,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Joel Babcock
 * Josh Morel
 * Mark Subryan
+* Maryan H.
 * Maxim Girbu
 * Melanie Maddix
 * Mustafa S
