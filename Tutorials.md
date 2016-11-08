@@ -134,6 +134,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Josh Morel
 * Mark Subryan
 * Mary McDonald
+* Maryan H.
 * Melanie Maddix
 * Mustafa S
 * Peter Schwanke
