@@ -186,6 +186,7 @@ Run following command in terminal:
 ### Add your name here:
 * Chelsea Ma
 * Ibrahim Ahmed
+* Maryan H.
 * Raul S
 * Sai Wai Maung
 * Umar Ahmed
@@ -221,6 +222,7 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 * Jia Cheng Hu
 * Josh Morel
 * Joshua Weissbock
+* Maryan H.
 * Matthew Mirvish
 * Myles Braithwaite
 * Rick Oliva
