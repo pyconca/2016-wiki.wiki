@@ -21,31 +21,31 @@ To follow along, attendees will require a laptop with pandas, numpy, matplotlib 
 Attendees should also download the exercise data from the Ontario open data portal. We'll be exploring a public sector salary database. [Download it here](https://files.ontario.ca/2015-combined-salary-seconded-utf8-en_3.csv).
 
 ### Add your name here:
-* Haris Bin Zahid
-* Darrell Aucoin
-* Melanie Maddix
-* Peter Schwanke
-* Josh Morel
-* Rick Oliva
-* Atul Bhardwaj
-* Sai Wai Maung
-* Maxim Girbu
-* Chelsea Ma
-* Chee Won
-* Ashley Beattie  
-* Mark Subryan
-* Dean Wang
-* Ryan Weir
-* Jia Cheng Hu
-* Bhaag Marway
-* Mustafa S
-* Sophy O
-* Felix C
-* Sam Bull
-* Joel Babcock
-* Hyuck Won
-* Raul S
 * Andre Erler
+* Ashley Beattie  
+* Atul Bhardwaj
+* Bhaag Marway
+* Chee Won
+* Chelsea Ma
+* Darrell Aucoin
+* Dean Wang
+* Felix C
+* Haris Bin Zahid
+* Hyuck Won
+* Jia Cheng Hu
+* Joel Babcock
+* Josh Morel
+* Mark Subryan
+* Maxim Girbu
+* Melanie Maddix
+* Mustafa S
+* Peter Schwanke
+* Raul S
+* Rick Oliva
+* Ryan Weir
+* Sai Wai Maung
+* Sam Bull
+* Sophy O
 
 ---
 
