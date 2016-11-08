@@ -45,7 +45,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Joel Babcock
 * Hyuck Won
 * Raul S
-
+* Andre Erler
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
@@ -73,6 +73,7 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 * Gary Tam
 * Chelsea Ma
 * Jia Cheng Hu
+* Andre Erler
 
 ---
 
@@ -133,6 +134,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Ryan Weir
 * Mustafa S
 * Sam Bull
+* Andre Erler
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
