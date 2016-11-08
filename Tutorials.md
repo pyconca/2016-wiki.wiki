@@ -123,26 +123,27 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 
 ### Add your name here:
 
-* Haris Bin Zahid
-* Vince Lau
-* Darrell Aucoin
-* Melanie Maddix
-* Peter Schwanke
-* Josh Morel
-* Mary McDonald
-* Jenny Midwinter
-* Riegie Jeyaranchen
-* Rick Oliva
-* Atul Bhardwaj
-* Sai Wai Maung
-* Chelsea Ma
-* Ashley Beattie  
-* Mark Subryan
-* Dean Wang
-* Ryan Weir
-* Mustafa S
-* Sam Bull
 * Andre Erler
+* Ashley Beattie  
+* Atul Bhardwaj
+* Chelsea Ma
+* Darrell Aucoin
+* Dean Wang
+* Haris Bin Zahid
+* Jenny Midwinter
+* Josh Morel
+* Mark Subryan
+* Mary McDonald
+* Melanie Maddix
+* Mustafa S
+* Peter Schwanke
+* Rick Oliva
+* Riegie Jeyaranchen
+* Ryan Weir
+* Sai Wai Maung
+* Sam Bull
+* Vince Lau
+
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
