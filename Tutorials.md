@@ -195,7 +195,7 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 
 *More instructions to come soon. Please check back*
 
-To be able to follow along to the whole tutorial, please install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages
+To be able to follow along to the whole tutorial, please install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a **big** download so I recommend you don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website.
 
 Another option is to use the free hosted version of MLDB. You will be able to do parts of the tutorial, but not build a complete plugin.
 
