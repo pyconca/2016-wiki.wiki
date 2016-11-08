@@ -110,6 +110,8 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 
 ### Software requirements:
 
+See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
+
 ### Add your name here:
 
 * Haris Bin Zahid
