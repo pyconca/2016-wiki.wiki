@@ -46,6 +46,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Hyuck Won
 * Raul S
 * Andre Erler
+
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
