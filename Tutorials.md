@@ -61,6 +61,12 @@ This tutorial, targeted at beginner and intermediate Python developers, will foc
 
 ### Software requirements:
 
+No software is required for this tutorial.  Most of the 70 minutes
+will be explanation and demonstration with no time for hands-on
+exercises.  However, feel free to have a Python REPL or Jupyter
+Notebook open to explore as you learn.  The Jupyter Notebook I'll be
+using in the tutorial should be available afterwards.
+
 ### Add your name here:
 
 * Vince Lau
