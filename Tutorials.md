@@ -191,6 +191,15 @@ Run following command in terminal:
 
 In this tutorial, we will build a real-time machine learning web app using Python and MLDB.ai. We will use MLDB's Tensorflow integration to use a deep learning model to embed images in a high dimensional conceptual space, and use that representation as features to do transfer learning. This will allow us to build a real-time image classification endpoint.
 
+### What to prepare before the tutorial
+
+*More instructions to come soon. Please check back*
+
+To be able to follow along to the whole tutorial, please install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages
+
+Another option is to use the free hosted version of MLDB. You will be able to do parts of the tutorial, but not build a complete plugin.
+
+
 ### Add your name here:
 
 * Darrell Aucoin
