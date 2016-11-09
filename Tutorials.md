@@ -48,6 +48,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Sam Bull
 * Sophy O
 * Tam Le
+* Jon Deng
 
 ---
 
@@ -84,6 +85,7 @@ using in the tutorial should be available afterwards.
 * Jia Cheng Hu
 * Andre Erler
 * Renee Chan
+* Jon Deng
 
 ---
 
@@ -192,6 +194,8 @@ Run following command in terminal:
 * Raul S
 * Sai Wai Maung
 * Umar Ahmed
+* Jia Cheng Hu
+* Jon Deng
 
 ---
 
@@ -233,3 +237,4 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 * Sam Bull
 * Vince Lau
 * Da Kuang
+* Jon Deng
