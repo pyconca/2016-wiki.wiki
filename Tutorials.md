@@ -83,6 +83,7 @@ using in the tutorial should be available afterwards.
 * Chelsea Ma
 * Jia Cheng Hu
 * Andre Erler
+* Renee Chan
 
 ---
 
