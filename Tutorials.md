@@ -48,7 +48,6 @@ Attendees should also download the exercise data from the Ontario open data port
 * Sam Bull
 * Sophy O
 * Tam Le
-* Da Kuang
 
 ---
 
@@ -146,7 +145,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Sai Wai Maung
 * Sam Bull
 * Vince Lau
-
+* Da Kuang
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -232,3 +231,4 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 * Sai Wai Maung
 * Sam Bull
 * Vince Lau
+* Da Kuang
