@@ -20,6 +20,13 @@ Sprints will be in room 631, and there will be obvious signage once you get off 
 * include sprint goals
 * encourage people to add their names to your sprint
 
+# Sponsor - [Wave](https://waveapps.com)
+How do you build software that can manage hundreds of millions of financial transactions and exponentially growing data processing requirements, while maintaining bank-level security and startup-speed software delivery? Ask the Wave team! 
+
+Wave is the world’s fastest-growing financial software for small businesses, with more than 2 million businesses signed up around the world. We’ve broken ground on innovative ways of solving horizontal scaling, multi-service architecture, resilient payments processing and bank transfers just to name a few. Wave has raised over $60 million in funding, and we’re looking for the best developers to join our Toronto-based development teams.
+
+Learn more at https://waveapps.com/careers
+
 # Projects
 
 # Your Project Name Here!
