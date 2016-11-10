@@ -91,6 +91,7 @@ using in the tutorial should be available afterwards.
 * Jon Deng
 * Carol Tam
 * Naresh Vempala
+* Jonathan Lin
 
 ---
 
