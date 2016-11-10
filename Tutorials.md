@@ -206,7 +206,7 @@ Run following command in terminal:
 * Jia Cheng Hu
 * Jon Deng
 * Jonathan Lin
-
+* Cesar Osorio
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
