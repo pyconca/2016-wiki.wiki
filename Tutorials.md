@@ -51,6 +51,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Jon Deng
 * Olivia Lin
 * Naresh Vempala
+* Jonathan Lin
 
 ---
 
