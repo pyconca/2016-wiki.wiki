@@ -205,6 +205,7 @@ Run following command in terminal:
 * Umar Ahmed
 * Jia Cheng Hu
 * Jon Deng
+* Jonathan Lin
 
 ---
 
