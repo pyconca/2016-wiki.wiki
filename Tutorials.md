@@ -89,6 +89,7 @@ using in the tutorial should be available afterwards.
 * Renee Chan
 * Jon Deng
 * Carol Tam
+* Naresh Vempala
 
 ---
 
