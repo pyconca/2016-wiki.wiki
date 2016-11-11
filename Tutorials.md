@@ -56,6 +56,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Liav Koren
 * Vijay Shankar Venkataraman
 * Luis Hernandez
+* Bill Tubbs
 
 ---
 
