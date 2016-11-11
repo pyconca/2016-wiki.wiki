@@ -256,6 +256,7 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 * Jia Cheng Hu
 * Josh Morel
 * Joshua Weissbock
+* Luis Hernandez
 * Maryan H.
 * Matthew Mirvish
 * Myles Braithwaite
