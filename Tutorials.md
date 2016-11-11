@@ -150,6 +150,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Haris Bin Zahid
 * Jenny Midwinter
 * Josh Morel
+* Luis Hernandez
 * Mark Subryan
 * Mary McDonald
 * Maryan H.
