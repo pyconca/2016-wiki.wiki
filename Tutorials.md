@@ -58,6 +58,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Luis Hernandez
 * Bill Tubbs
 * Girish Siruvani
+* Ryan Scott
 
 ---
 
