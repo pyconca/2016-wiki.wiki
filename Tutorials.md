@@ -64,6 +64,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Dan Gale
 * Patrick Walls
 * Andrei Fajardo
+* Rakesh Gohel
 
 ---
 
