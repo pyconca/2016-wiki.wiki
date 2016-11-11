@@ -93,6 +93,7 @@ using in the tutorial should be available afterwards.
 * Carol Tam
 * Naresh Vempala
 * Jonathan Lin
+* Willie Ausrotas
 
 ---
 
