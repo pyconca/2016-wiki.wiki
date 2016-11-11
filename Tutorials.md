@@ -163,6 +163,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Hyuck Won
 * Carol Tam
 * Naresh Vempala
+* Vijay Shankar Venkataraman
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -212,6 +213,7 @@ Run following command in terminal:
 * Jon Deng
 * Jonathan Lin
 * Cesar Osorio
+* Vijay Shankar Venkataraman
 
 
 ---
