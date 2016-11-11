@@ -53,6 +53,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Olivia Lin
 * Naresh Vempala
 * Jonathan Lin
+* Liav Koren
 
 ---
 
@@ -118,6 +119,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Sai Wai Maung
 * Chelsea Ma
 * Jason Cornell
+* Liav Koren
 
 ---
 
@@ -249,6 +251,7 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 * Riegie Jeyaranchen
 * Sai Wai Maung
 * Sam Bull
+* Liav Koren
 * Vince Lau
 * Da Kuang
 * Jon Deng
