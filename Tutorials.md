@@ -97,6 +97,7 @@ using in the tutorial should be available afterwards.
 * Naresh Vempala
 * Jonathan Lin
 * Willie Ausrotas
+* Luis Hernandez
 
 ---
 
