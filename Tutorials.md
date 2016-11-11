@@ -230,6 +230,7 @@ Run following command in terminal:
 * Cesar Osorio
 * Vijay Shankar Venkataraman
 * Girish Siruvani
+* Pranav Dobhal
 
 
 ---
