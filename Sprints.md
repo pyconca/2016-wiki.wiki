@@ -36,3 +36,10 @@ Learn more at https://waveapps.com/careers
 * Interested in sprinting on This Project? Add your name:
  * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list: <https://github.com/pyconca/2015-wiki/>
+
+# PyCon Canada API
+
+* Description: PyCon Canada needs an API! Organizing this event involves a lot of wrangling of the two most important aspects: People and Scheduling Events. We would really benefit from an expressive data model that would serve as the basis for our website, internal organization and the programme solicitation & review process. We need integrations with 3rd party services (Eventmobi, Eventbrite, Slack, Google Drive) and we need the data to be readily accessible in a secure way from automation scripts and other bespoke apps.
+* Main Contact: [Peter McCormick](mailto:peter@pycon.ca)
+* Interested in sprinting on this? Add your name:
+ * Peter McCormick
