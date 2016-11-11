@@ -107,6 +107,7 @@ using in the tutorial should be available afterwards.
 * Luis Hernandez
 * Girish Siruvani
 * Pranav Dobhal
+* Mark Jeromin
 
 ---
 
@@ -281,3 +282,4 @@ To be able to follow along the tutorial, you have two options:
 * Girish Siruvani
 * Pranav Dobhal
 * Patrick Walls
+* Mark Jeromin
