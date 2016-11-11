@@ -186,6 +186,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Raul S
 * Patrick Walls
 * Andrei Fajardo
+* Rakesh Gohel
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
 
@@ -288,3 +289,4 @@ To be able to follow along the tutorial, you have two options:
 * Mark Jeromin
 * Tam Le
 * Andrei Fajardo
+* Rakesh Gohel
