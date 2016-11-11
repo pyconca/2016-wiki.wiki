@@ -54,6 +54,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Naresh Vempala
 * Jonathan Lin
 * Liav Koren
+* Vijay Shankar Venkataraman
 
 ---
 
