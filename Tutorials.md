@@ -39,6 +39,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Maryan H.
 * Maxim Girbu
 * Melanie Maddix
+* Michael T.
 * Mustafa S
 * Peter Schwanke
 * Raul S
