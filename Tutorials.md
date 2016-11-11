@@ -18,6 +18,8 @@ pandas is a powerful data analysis library that can quickly churn insights from 
 
 To follow along, attendees will require a laptop with pandas, numpy, matplotlib and Jupyter packages pre-installed. Roberto recommends the [Anaconda data science platform](https://www.continuum.io/downloads) which provides an easy, cross-platform installation of all of these tools.
 
+The Jupyter notebooks we'll be working with are on [this GitHub repo](https://github.com/robroc/pycon-intro-pandas). It contains the full tutorial walkthrough, an exercise notebook, and another one with the answers (don't cheat!). I reccomend starting with a blank notebook and typing things out yourself.
+
 Attendees should also download the exercise data from the Ontario open data portal. We'll be exploring a public sector salary database. [Download it here](https://files.ontario.ca/2015-combined-salary-seconded-utf8-en_3.csv).
 
 ### Add your name here:
