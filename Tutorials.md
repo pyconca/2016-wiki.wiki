@@ -250,3 +250,4 @@ Another option is to use the free hosted version of MLDB. You will be able to do
 * Vince Lau
 * Da Kuang
 * Jon Deng
+* Steven Seguin 
