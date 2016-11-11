@@ -59,6 +59,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Bill Tubbs
 * Girish Siruvani
 * Ryan Scott
+* Dan Gale
 
 ---
 
@@ -172,6 +173,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Naresh Vempala
 * Vijay Shankar Venkataraman
 * Girish Siruvani
+* Dan Gale
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
