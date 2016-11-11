@@ -110,6 +110,7 @@ using in the tutorial should be available afterwards.
 * Girish Siruvani
 * Pranav Dobhal
 * Mark Jeromin
+* Joel Babcock
 
 ---
 
