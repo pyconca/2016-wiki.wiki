@@ -119,6 +119,7 @@ using in the tutorial should be available afterwards.
 * Joel Babcock
 * Niladri Mohanty
 * Peter Jones
+* Rathusshan Kuganesan
 
 ---
 
@@ -202,6 +203,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Niladri Mohanty
 * François Maillet
 * David Dou
+* Rathusshan Kuganesan
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -314,3 +316,4 @@ To be able to follow along the tutorial, you have two options:
 * Dan Gale
 * Niladri Mohanty
 * David Dou
+* Rathusshan Kuganesan
