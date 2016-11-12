@@ -332,4 +332,4 @@ To be able to follow along the tutorial, you have two options:
 * Zak Semenov
 * Olivia Lin
 * Edward Shim
-* Abhinav DOomra
+* Abhinav Doomra
