@@ -66,6 +66,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Andrei Fajardo
 * Rakesh Gohel
 * Scott A
+* Andrew Crews
 
 ---
 
