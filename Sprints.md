@@ -48,6 +48,16 @@ Learn more at https://waveapps.com/careers
 * Sprint tasks / issues list:
  * Build a simple implementation of event sourcing
 
+# Ensemble Class - Publish and Improve 
+
+* [Introduced in Andre's Talks on Saturday](https://2016.pycon.ca/en/schedule/088-andre-r-erler/)
+* Main Contact: [Andre R. Erler](mailto:A.R.Erler@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+ * [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:
+ * pull code from older projects and make new generic module with Ensemble functionality
+ * implement array-like element access and indexing
+
 # Your Project Name Here!
 
 * [Project Link](https://pycon.ca/)
