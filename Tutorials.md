@@ -265,6 +265,7 @@ Run following command in terminal:
 * Niladri Mohanty
 * Rick Oliva
 * Chee Won
+* Olivia Lin
 
 ---
 
@@ -322,3 +323,5 @@ To be able to follow along the tutorial, you have two options:
 * David Dou
 * Rathusshan Kuganesan
 * Zak Semenov
+* Olivia Lin
+* Edward Shim
