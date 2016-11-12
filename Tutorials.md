@@ -162,6 +162,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Steedan Crowe
 * Trevor Morgan
 * Gary Tam
+* Haris Bin Zahid
 
 ---
 
