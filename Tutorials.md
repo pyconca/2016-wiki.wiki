@@ -292,6 +292,7 @@ Run following command in terminal:
 * Steve Izma
 * Ahmed Khan
 * Robin Bandzar
+
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
