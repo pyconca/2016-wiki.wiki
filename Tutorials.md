@@ -170,6 +170,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Peter S
 * Warren M
 * Andre Erler
+
 ---
 
 ## [From gigabytes to petabytes and beyond with PySpark](https://2016.pycon.ca/en/schedule/096-mike-sukmanowsky/)
