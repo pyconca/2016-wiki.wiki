@@ -155,6 +155,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Ksenia Gueletina
 * Riegie Jeyaranchen
 * Steedan Crowe
+* Trevor Morgan
 
 ---
 
