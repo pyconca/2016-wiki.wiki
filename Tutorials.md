@@ -131,6 +131,7 @@ using in the tutorial should be available afterwards.
 * Trevor Morgan
 * Da Kuang
 * Abhinav Doomra
+* Mike Sukmanowsky
 
 ---
 
