@@ -73,7 +73,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Craig Henriques
 * Tanya Stemberger
 * Maya Uemura
-
+* Zak Semenov
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
@@ -121,6 +121,7 @@ using in the tutorial should be available afterwards.
 * Niladri Mohanty
 * Peter Jones
 * Rathusshan Kuganesan
+* Zak Semenov
 
 ---
 
