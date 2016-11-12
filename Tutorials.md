@@ -262,6 +262,7 @@ Run following command in terminal:
 * Brad Stimpson
 * Niladri Mohanty
 * Rick Oliva
+* Chee Won
 
 ---
 
