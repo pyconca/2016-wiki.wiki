@@ -166,7 +166,6 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * John K
 * Peter S
 * Warren M
-
 ---
 
 ## [From gigabytes to petabytes and beyond with PySpark](https://2016.pycon.ca/en/schedule/096-mike-sukmanowsky/)
@@ -291,6 +290,8 @@ Run following command in terminal:
 * Abhinav Doomra
 * Gary Tam
 * Steve Izma
+* Ahmed Khan
+* Robin Bandzar
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
@@ -350,3 +351,5 @@ To be able to follow along the tutorial, you have two options:
 * Abhinav Doomra
 * Alex Galea
 * Daniel Snider
+* Ahmed Khan
+* Robin Bandzar
