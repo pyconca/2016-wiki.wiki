@@ -255,6 +255,7 @@ Run following command in terminal:
 * Davin Baragiotta
 * Brad Stimpson
 * Niladri Mohanty
+* Rick Oliva
 
 ---
 
