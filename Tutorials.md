@@ -165,6 +165,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Haris Bin Zahid
 * John K
 * Peter S
+* Warren M
 
 ---
 
