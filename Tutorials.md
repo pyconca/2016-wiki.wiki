@@ -296,3 +296,4 @@ To be able to follow along the tutorial, you have two options:
 * Tam Le
 * Andrei Fajardo
 * Rakesh Gohel
+* Davin Baragiotta
