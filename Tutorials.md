@@ -70,6 +70,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Andrew Crews
 * Javier Moreno
 + Roman Kunin
+* Niladri Mohanty
 
 ---
 
@@ -116,6 +117,7 @@ using in the tutorial should be available afterwards.
 * Pranav Dobhal
 * Mark Jeromin
 * Joel Babcock
+* Niladri Mohanty
 
 ---
 
@@ -195,6 +197,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Rakesh Gohel
 * Javier Moreno
 + Roman Kunin
+* Niladri Mohanty
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -250,6 +253,7 @@ Run following command in terminal:
 * Rakesh Gohel
 * Davin Baragiotta
 * Brad Stimpson
+* Niladri Mohanty
 
 ---
 
@@ -303,3 +307,4 @@ To be able to follow along the tutorial, you have two options:
 * Rakesh Gohel
 * Davin Baragiotta
 * Dan Gale
+* Niladri Mohanty
