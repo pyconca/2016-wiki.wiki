@@ -235,6 +235,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Olivia Lin
 * Asad Ali
 * Davin Baragiotta
+* Tristan Boudreault (51st, but in case a spot opens) 
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -302,6 +303,7 @@ Run following command in terminal:
 * Robin Bandzar
 * Asad Ali
 * Raza Ali
+* Tristan Boudreault
 
 ---
 
