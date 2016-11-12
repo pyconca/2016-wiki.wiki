@@ -177,7 +177,6 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Melanie Maddix
 * Mustafa S
 * Peter Schwanke
-* Rick Oliva
 * Riegie Jeyaranchen
 * Ryan Weir
 * Sai Wai Maung
