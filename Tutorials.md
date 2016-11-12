@@ -162,6 +162,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Riegie Jeyaranchen
 * Steedan Crowe
 * Trevor Morgan
+* Gary Tam
 
 ---
 
@@ -222,6 +223,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Daniel Li
 * Winfield Chen
 * Flora Zhang
+* Gary Tam
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -283,6 +285,7 @@ Run following command in terminal:
 * Chee Won
 * Olivia Lin
 * Abhinav Doomra
+* Gary Tam
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
