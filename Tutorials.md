@@ -74,7 +74,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Maya Uemura
 * Zak Semenov
 * Edward Shim
-
+* Munir Raza
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
@@ -156,7 +156,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Riegie Jeyaranchen
 * Steedan Crowe
 * Trevor Morgan
-
+* Munir Raza
 ---
 
 ## [From gigabytes to petabytes and beyond with PySpark](https://2016.pycon.ca/en/schedule/096-mike-sukmanowsky/)
@@ -210,7 +210,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * François Maillet
 * David Dou
 * Rathusshan Kuganesan
-
+* Munir Raza
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
 
@@ -269,7 +269,7 @@ Run following command in terminal:
 * Rick Oliva
 * Chee Won
 * Olivia Lin
-
+* Munir Raza
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
@@ -327,3 +327,4 @@ To be able to follow along the tutorial, you have two options:
 * Zak Semenov
 * Olivia Lin
 * Edward Shim
+* Munir Raza
