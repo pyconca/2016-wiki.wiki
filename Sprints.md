@@ -51,6 +51,7 @@ Learn more at https://waveapps.com/careers
 # Ensemble Class - Publish and Improve 
 
 * [Introduced in Andre's Talks on Saturday](https://2016.pycon.ca/en/schedule/088-andre-r-erler/)
+ * Two current implementations are available [here](https://github.com/aerler/GeoPy/blob/master/src/geodata/base.py) and [here](https://github.com/aerler/HGS-Tools/blob/master/Python/hgsrun/hgs_ensemble.py)
 * Main Contact: [Andre R. Erler](mailto:A.R.Erler@gmail.com)
 * Interested in sprinting on This Project? Add your name:
  * [Sprinter One](mailto:sprinterone@mailinator.com)
