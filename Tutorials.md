@@ -100,7 +100,6 @@ using in the tutorial should be available afterwards.
 * Mary McDonald
 * Jenny Midwinter
 * Riegie Jeyaranchen
-* Rick Oliva
 * Atul Bhardwaj
 * Gary Tam
 * Chelsea Ma
