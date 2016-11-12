@@ -29,6 +29,16 @@ Learn more at https://waveapps.com/careers
 
 # Projects
 
+
+# Django Sharding Library Improvement
+
+* [Django Sharding Library](https://github.com/JBKahn/django-sharding)
+* Main Contact: [Can Zhang](mailto:czhang@waveapps.com)
+* Interested in sprinting on This Project? Add your name:
+ * [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:
+ * Simplify shard routing logic in [`generate_id()`](https://github.com/JBKahn/django-sharding/blob/6ffc60e7138f80959d2ff590a309c5e831323707/django_sharding_library/fields.py#L234)
+
 # Your Project Name Here!
 
 * [Project Link](https://pycon.ca/)
