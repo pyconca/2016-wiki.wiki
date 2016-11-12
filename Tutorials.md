@@ -231,6 +231,8 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Gary Tam
 * Yusi Fan
 * Olivia Lin
+* Asad Ali
+
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -296,6 +298,8 @@ Run following command in terminal:
 * Steve Izma
 * Ahmed Khan
 * Robin Bandzar
+* Asad Ali
+* Raza Ali
 
 ---
 
@@ -358,3 +362,5 @@ To be able to follow along the tutorial, you have two options:
 * Daniel Snider
 * Ahmed Khan
 * Robin Bandzar
+* Asad Ali
+* Raza Ali
