@@ -76,6 +76,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Zak Semenov
 * Edward Shim
 * Abhinav Doomra
+* Alex Galea
 
 ---
 
@@ -214,6 +215,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * David Dou
 * Rathusshan Kuganesan
 * Abhinav Doomra
+* Alex Galea
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -333,3 +335,4 @@ To be able to follow along the tutorial, you have two options:
 * Olivia Lin
 * Edward Shim
 * Abhinav Doomra
+* Alex Galea
