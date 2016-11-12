@@ -125,6 +125,7 @@ using in the tutorial should be available afterwards.
 * Zak Semenov
 * Steedan Crowe
 * Trevor Morgan
+* Da Kuang
 
 ---
 
