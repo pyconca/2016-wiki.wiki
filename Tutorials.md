@@ -23,6 +23,7 @@ The Jupyter notebooks we'll be working with are on [this GitHub repo](https://gi
 Attendees should also download the exercise data from the Ontario open data portal. We'll be exploring a public sector salary database. [Download it here](https://files.ontario.ca/2015-combined-salary-seconded-utf8-en_3.csv).
 
 ### Add your name here:
+* Munir Raza
 * Andre Erler
 * Ashley Beattie  
 * Atul Bhardwaj
@@ -74,7 +75,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Maya Uemura
 * Zak Semenov
 * Edward Shim
-* Munir Raza
+
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
@@ -142,7 +143,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 ### Software requirements:
 
 ### Add your name here:
-
+* Munir Raza
 * Ryan Wilson-Perkin
 * Jean-Yves Razafy
 * Bhaag Marway
@@ -156,7 +157,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Riegie Jeyaranchen
 * Steedan Crowe
 * Trevor Morgan
-* Munir Raza
+
 ---
 
 ## [From gigabytes to petabytes and beyond with PySpark](https://2016.pycon.ca/en/schedule/096-mike-sukmanowsky/)
@@ -172,7 +173,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 
 ### Add your name here:
-
+* Munir Raza
 * Andre Erler
 * Ashley Beattie  
 * Atul Bhardwaj
@@ -210,7 +211,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * François Maillet
 * David Dou
 * Rathusshan Kuganesan
-* Munir Raza
+
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
 
@@ -249,6 +250,7 @@ Run following command in terminal:
 * You should now be able to run this in python: import pytesser
 
 ### Add your name here:
+* Munir Raza
 * Chelsea Ma
 * Ibrahim Ahmed
 * Maryan H.
@@ -269,7 +271,6 @@ Run following command in terminal:
 * Rick Oliva
 * Chee Won
 * Olivia Lin
-* Munir Raza
 ---
 
 ## [Building a real-time image classification web app with Python and MLDB.ai](https://2016.pycon.ca/en/schedule/071-francois-maillet/)
@@ -289,7 +290,7 @@ To be able to follow along the tutorial, you have two options:
 2) Install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a **big** download so don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website. Please make sure you version of MLDB is activated and try to connect to it prior to the tutorial.
 
 ### Add your name here:
-
+* Munir Raza
 * Ashley Beattie
 * Atul Bhardwaj
 * Bhaag Marway
@@ -327,4 +328,3 @@ To be able to follow along the tutorial, you have two options:
 * Zak Semenov
 * Olivia Lin
 * Edward Shim
-* Munir Raza
