@@ -185,9 +185,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Mark Subryan
 * Mary McDonald
 * Maryan H.
-* Melanie Maddix
 * Mustafa S
-* Peter Schwanke
 * Riegie Jeyaranchen
 * Ryan Weir
 * Sai Wai Maung
