@@ -312,3 +312,4 @@ To be able to follow along the tutorial, you have two options:
 * Davin Baragiotta
 * Dan Gale
 * Niladri Mohanty
+* David Dou
