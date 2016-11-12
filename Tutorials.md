@@ -316,7 +316,6 @@ To be able to follow along the tutorial, you have two options:
 * Sai Wai Maung
 * Sam Bull
 * Liav Koren
-* Vince Lau
 * Da Kuang
 * Jon Deng
 * Steven Seguin 
