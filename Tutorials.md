@@ -243,6 +243,7 @@ Run following command in terminal:
 * Girish Siruvani
 * Pranav Dobhal
 * Rakesh Gohel
+* Davin Baragiotta
 
 
 ---
