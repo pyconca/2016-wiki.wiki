@@ -249,7 +249,7 @@ Run following command in terminal:
 * Pranav Dobhal
 * Rakesh Gohel
 * Davin Baragiotta
-
+* Brad Stimpson
 
 ---
 
