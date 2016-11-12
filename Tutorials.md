@@ -69,6 +69,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Scott A
 * Andrew Crews
 * Javier Moreno
++ Roman Kunin
 
 ---
 
@@ -193,6 +194,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Andrei Fajardo
 * Rakesh Gohel
 * Javier Moreno
++ Roman Kunin
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
