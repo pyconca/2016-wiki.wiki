@@ -299,3 +299,4 @@ To be able to follow along the tutorial, you have two options:
 * Andrei Fajardo
 * Rakesh Gohel
 * Davin Baragiotta
+* Dan Gale
