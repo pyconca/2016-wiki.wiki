@@ -134,7 +134,7 @@ using in the tutorial should be available afterwards.
 * Mike Sukmanowsky
 * Cesar Osorio
 * Veronica Andric
-
+* Oliver Loertscher
 ---
 
 ## __NEW!__ [Introducing security earlier into the SDLC - how to hack your own apps](https://2016.pycon.ca/en/schedule/053-tanya-janca/)
