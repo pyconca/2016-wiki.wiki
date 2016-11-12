@@ -123,6 +123,8 @@ using in the tutorial should be available afterwards.
 * Peter Jones
 * Rathusshan Kuganesan
 * Zak Semenov
+* Steedan Crowe
+* Trevor Morgan
 
 ---
 
@@ -151,6 +153,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Mayya Sharipova
 * Ksenia Gueletina
 * Riegie Jeyaranchen
+* steedan 
 
 ---
 
