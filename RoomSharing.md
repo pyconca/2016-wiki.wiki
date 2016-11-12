@@ -21,4 +21,4 @@ Remember that there will be sprints on Nov. 14th and 15th, and even if you are n
 * (example) Nov. 12th - 14th, John Doe <johndoe@example.com>, willing to split a hotel room, no dogs.
 *  Nov. 11th - 13th, Beth Hak <bethahak@gmail.com>, looking for a host/hostess, willing to split a hotel room/AirBnB, non-smokers, pets are OK.
 
-*  need a sofa or bed just for Sat 12 Nov, happy to pay (or reciprocate if you'd like to visit San Francisco)  thx en <enzyme@bu.edu> 
+*  need a sofa or bed just for Sat 12 Nov, happy to pay (and/or reciprocate if you'd like to visit San Francisco)  thx!  nathan   <nathanmkohn@hotmail.com>
