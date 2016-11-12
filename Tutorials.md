@@ -71,6 +71,7 @@ Attendees should also download the exercise data from the Ontario open data port
 + Roman Kunin
 * Niladri Mohanty
 * Craig Henriques
+* Tanya Stemberger
 
 ---
 
