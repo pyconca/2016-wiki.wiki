@@ -72,6 +72,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Niladri Mohanty
 * Craig Henriques
 * Tanya Stemberger
+* Maya Uemura
 
 ---
 
