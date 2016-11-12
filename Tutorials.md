@@ -346,3 +346,4 @@ To be able to follow along the tutorial, you have two options:
 * Edward Shim
 * Abhinav Doomra
 * Alex Galea
+* Daniel Snider
