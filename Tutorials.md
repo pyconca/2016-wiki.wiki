@@ -118,6 +118,7 @@ using in the tutorial should be available afterwards.
 * Mark Jeromin
 * Joel Babcock
 * Niladri Mohanty
+* Peter Jones
 
 ---
 
