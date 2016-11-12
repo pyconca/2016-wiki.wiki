@@ -39,6 +39,15 @@ Learn more at https://waveapps.com/careers
 * Sprint tasks / issues list:
  * Simplify shard routing logic in [`generate_id()`](https://github.com/JBKahn/django-sharding/blob/6ffc60e7138f80959d2ff590a309c5e831323707/django_sharding_library/fields.py#L234)
 
+# Event Sourcing Reference Implementation
+
+* [A Talk given by Alex Tucker at Pycon Canada 2015](https://www.youtube.com/watch?v=e2ikLB1Ka3Q)
+* Main Contact: [Can Zhang](mailto:czhang@waveapps.com)
+* Interested in sprinting on This Project? Add your name:
+ * [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:
+ * Build a simple implementation of event sourcing
+
 # Your Project Name Here!
 
 * [Project Link](https://pycon.ca/)
