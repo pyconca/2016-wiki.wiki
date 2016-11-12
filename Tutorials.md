@@ -145,6 +145,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Liav Koren
 * Mayya Sharipova
 * Ksenia Gueletina
+* Riegie Jeyaranchen
 
 ---
 
