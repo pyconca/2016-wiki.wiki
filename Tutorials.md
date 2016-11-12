@@ -132,6 +132,7 @@ using in the tutorial should be available afterwards.
 * Da Kuang
 * Abhinav Doomra
 * Mike Sukmanowsky
+* Cesar Osorio
 
 ---
 
