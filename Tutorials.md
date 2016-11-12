@@ -133,6 +133,7 @@ using in the tutorial should be available afterwards.
 * Abhinav Doomra
 * Mike Sukmanowsky
 * Cesar Osorio
+* Veronica Andric
 
 ---
 
