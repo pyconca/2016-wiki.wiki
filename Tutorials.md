@@ -73,6 +73,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Tanya Stemberger
 * Maya Uemura
 * Zak Semenov
+* Edward Shim
 ---
 
 ## [They're names, not variables!](https://2016.pycon.ca/en/schedule/093-stuart-williams/)
