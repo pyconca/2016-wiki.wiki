@@ -49,7 +49,6 @@ Attendees should also download the exercise data from the Ontario open data port
 * Sai Wai Maung
 * Sam Bull
 * Sophy O
-* Tam Le
 * Jon Deng
 * Olivia Lin
 * Naresh Vempala
