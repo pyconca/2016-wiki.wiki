@@ -316,7 +316,6 @@ To be able to follow along the tutorial, you have two options:
 * Pranav Dobhal
 * Patrick Walls
 * Mark Jeromin
-* Tam Le
 * Andrei Fajardo
 * Rakesh Gohel
 * Davin Baragiotta
