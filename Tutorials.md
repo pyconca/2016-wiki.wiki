@@ -318,3 +318,4 @@ To be able to follow along the tutorial, you have two options:
 * Niladri Mohanty
 * David Dou
 * Rathusshan Kuganesan
+* Zak Semenov
