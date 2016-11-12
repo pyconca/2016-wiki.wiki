@@ -77,6 +77,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Edward Shim
 * Abhinav Doomra
 * Alex Galea
+* Alexander Hosking
 
 ---
 
