@@ -194,7 +194,6 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Darrell Aucoin
 * Dean Wang
 * Haris Bin Zahid
-* Jenny Midwinter
 * Josh Morel
 * Luis Hernandez
 * Mark Subryan
