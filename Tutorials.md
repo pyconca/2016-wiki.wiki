@@ -306,6 +306,7 @@ Run following command in terminal:
 * Yesh K
 * Dean Wang
 * Riegie Jeyaranchen
+* Alex Liu
 
 ---
 
