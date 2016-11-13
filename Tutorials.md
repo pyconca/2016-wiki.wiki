@@ -204,7 +204,6 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Ryan Weir
 * Sai Wai Maung
 * Sam Bull
-* Vince Lau
 * Da Kuang
 * Hyuck Won
 * Carol Tam
