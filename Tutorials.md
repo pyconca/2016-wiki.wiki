@@ -378,3 +378,4 @@ The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-
 * Raza Ali
 * Paul Mullins
 * Martin Hill
+* Ronan Cimadure
