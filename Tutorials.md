@@ -308,6 +308,7 @@ Run following command in terminal:
 * Riegie Jeyaranchen
 * Alex Liu
 * Alexander Hosking
+* Geoff Gilmour-Taylor
 
 ---
 
