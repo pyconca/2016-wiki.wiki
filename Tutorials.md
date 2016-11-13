@@ -348,6 +348,7 @@ To be able to follow along the tutorial, you have two options:
 * Da Kuang
 * Jon Deng
 * Steven Seguin 
+* Vince Lau
 * Girish Siruvani
 * Pranav Dobhal
 * Patrick Walls
