@@ -274,6 +274,8 @@ Run following command in terminal:
 * Open pytesser.py and change the path tesseract_exe_name so it points to the location of tesseract.exe (for the above site-packages location, you would use): r'C:\Users\UID\AppData\Local\Continuum\Anaconda2\Lib\site-packages\pytesser\tesseract'
 * You should now be able to run this in python: import pytesser
 
+Source code and more instructions available in this repo https://github.com/srbhmitt/pycon-tutorial
+
 ### Add your name here:
 * Munir Raza
 * Chelsea Ma
