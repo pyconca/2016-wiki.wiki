@@ -309,6 +309,7 @@ Run following command in terminal:
 * Alex Liu
 * Alexander Hosking
 * Geoff Gilmour-Taylor
+* Ronan Cimadure
 
 ---
 
