@@ -57,7 +57,6 @@ Attendees should also download the exercise data from the Ontario open data port
 * Liav Koren
 * Vijay Shankar Venkataraman
 * Luis Hernandez
-* Bill Tubbs
 * Girish Siruvani
 * Ryan A
 * Ryan Scott
@@ -312,6 +311,8 @@ Source code and more instructions available in this repo https://github.com/srbh
 * Alexander Hosking
 * Geoff Gilmour-Taylor
 * Ronan Cimadure
+* Bill Tubbs
+
 
 ---
 
