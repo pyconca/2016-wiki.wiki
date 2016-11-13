@@ -307,6 +307,7 @@ Run following command in terminal:
 * Dean Wang
 * Riegie Jeyaranchen
 * Alex Liu
+* Alexander Hosking
 
 ---
 
