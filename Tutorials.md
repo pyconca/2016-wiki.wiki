@@ -18,12 +18,9 @@ pandas is a powerful data analysis library that can quickly churn insights from 
 
 To follow along, attendees will require a laptop with pandas, numpy, matplotlib and Jupyter packages pre-installed. Roberto recommends the [Anaconda data science platform](https://www.continuum.io/downloads) which provides an easy, cross-platform installation of all of these tools.
 
-The Jupyter notebooks we'll be working with are on [this GitHub repo](https://github.com/robroc/pycon-intro-pandas). It contains the full tutorial walkthrough, an exercise notebook, and another one with the answers (don't cheat!). I reccomend starting with a blank notebook and typing things out yourself.
-
 Attendees should also download the exercise data from the Ontario open data portal. We'll be exploring a public sector salary database. [Download it here](https://files.ontario.ca/2015-combined-salary-seconded-utf8-en_3.csv).
 
 ### Add your name here:
-* Munir Raza
 * Andre Erler
 * Ashley Beattie  
 * Atul Bhardwaj
@@ -46,10 +43,12 @@ Attendees should also download the exercise data from the Ontario open data port
 * Mustafa S
 * Peter Schwanke
 * Raul S
+* Rick Oliva
 * Ryan Weir
 * Sai Wai Maung
 * Sam Bull
 * Sophy O
+* Tam Le
 * Jon Deng
 * Olivia Lin
 * Naresh Vempala
@@ -57,26 +56,7 @@ Attendees should also download the exercise data from the Ontario open data port
 * Liav Koren
 * Vijay Shankar Venkataraman
 * Luis Hernandez
-* Girish Siruvani
-* Ryan A
-* Ryan Scott
-* Dan Gale
-* Patrick Walls
-* Andrei Fajardo
-* Rakesh Gohel
-* Scott A
-* Andrew Crews
-* Javier Moreno
-+ Roman Kunin
-* Niladri Mohanty
-* Craig Henriques
-* Tanya Stemberger
-* Maya Uemura
-* Zak Semenov
-* Edward Shim
-* Alex Galea
-* Alexander Hosking
-* Jiaxi Liang
+* Bill Tubbs
 
 ---
 
@@ -106,6 +86,7 @@ using in the tutorial should be available afterwards.
 * Mary McDonald
 * Jenny Midwinter
 * Riegie Jeyaranchen
+* Rick Oliva
 * Atul Bhardwaj
 * Gary Tam
 * Chelsea Ma
@@ -118,22 +99,7 @@ using in the tutorial should be available afterwards.
 * Jonathan Lin
 * Willie Ausrotas
 * Luis Hernandez
-* Girish Siruvani
-* Pranav Dobhal
-* Mark Jeromin
-* Joel Babcock
-* Niladri Mohanty
-* Peter Jones
-* Rathusshan Kuganesan
-* Zak Semenov
-* Steedan Crowe
-* Trevor Morgan
-* Da Kuang
-* Abhinav Doomra
-* Mike Sukmanowsky
-* Cesar Osorio
-* Veronica Andric
-Oliver Loertscher
+
 ---
 
 ## __NEW!__ [Introducing security earlier into the SDLC - how to hack your own apps](https://2016.pycon.ca/en/schedule/053-tanya-janca/)
@@ -149,7 +115,7 @@ This talk will include hands on demo of how to find security flaws, how they hap
 ### Software requirements:
 
 ### Add your name here:
-* Munir Raza
+
 * Ryan Wilson-Perkin
 * Jean-Yves Razafy
 * Bhaag Marway
@@ -158,17 +124,6 @@ This talk will include hands on demo of how to find security flaws, how they hap
 * Chelsea Ma
 * Jason Cornell
 * Liav Koren
-* Mayya Sharipova
-* Ksenia Gueletina
-* Riegie Jeyaranchen
-* Steedan Crowe
-* Trevor Morgan
-* Gary Tam
-* Haris Bin Zahid
-* John K
-* Peter S
-* Warren M
-* Andre Erler
 
 ---
 
@@ -185,7 +140,7 @@ Imagine writing a Python program that could just as easily process a few gigabyt
 See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 
 ### Add your name here:
-* Munir Raza
+
 * Andre Erler
 * Ashley Beattie  
 * Atul Bhardwaj
@@ -193,48 +148,25 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Darrell Aucoin
 * Dean Wang
 * Haris Bin Zahid
+* Jenny Midwinter
 * Josh Morel
-* Luis Hernandez
 * Mark Subryan
 * Mary McDonald
 * Maryan H.
+* Melanie Maddix
 * Mustafa S
+* Peter Schwanke
+* Rick Oliva
 * Riegie Jeyaranchen
 * Ryan Weir
 * Sai Wai Maung
 * Sam Bull
+* Vince Lau
 * Da Kuang
 * Hyuck Won
 * Carol Tam
 * Naresh Vempala
 * Vijay Shankar Venkataraman
-* Girish Siruvani
-* Dan Gale
-* Pranav Dobhal
-* Raul S
-* Patrick Walls
-* Andrei Fajardo
-* Rakesh Gohel
-* Javier Moreno
-+ Roman Kunin
-* Niladri Mohanty
-* François Maillet
-* David Dou
-* Rathusshan Kuganesan
-* Abhinav Doomra
-* Alex Galea
-* Ian Whitestone
-* Daniel Li
-* Winfield Chen
-* Flora Zhang
-* Gary Tam
-* Yusi Fan
-* Olivia Lin
-* Asad Ali
-* Davin Baragiotta
-* Tristan Boudreault
-* Tudor Morosan (50th)
-* Renat Gataullin
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
@@ -273,10 +205,7 @@ Run following command in terminal:
 * Open pytesser.py and change the path tesseract_exe_name so it points to the location of tesseract.exe (for the above site-packages location, you would use): r'C:\Users\UID\AppData\Local\Continuum\Anaconda2\Lib\site-packages\pytesser\tesseract'
 * You should now be able to run this in python: import pytesser
 
-Source code and more instructions available in this repo https://github.com/srbhmitt/pycon-tutorial
-
 ### Add your name here:
-* Munir Raza
 * Chelsea Ma
 * Ibrahim Ahmed
 * Maryan H.
@@ -288,30 +217,6 @@ Source code and more instructions available in this repo https://github.com/srbh
 * Jonathan Lin
 * Cesar Osorio
 * Vijay Shankar Venkataraman
-* Girish Siruvani
-* Pranav Dobhal
-* Rakesh Gohel
-* Davin Baragiotta
-* Brad Stimpson
-* Niladri Mohanty
-* Chee Won
-* Olivia Lin
-* Abhinav Doomra
-* Gary Tam
-* Steve Izma
-* Ahmed Khan
-* Robin Bandzar
-* Asad Ali
-* Raza Ali
-* Tristan Boudreault
-* Yesh K
-* Dean Wang
-* Riegie Jeyaranchen
-* Alex Liu
-* Alexander Hosking
-* Geoff Gilmour-Taylor
-* Ronan Cimadure
-* Bill Tubbs
 
 
 ---
@@ -326,16 +231,15 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 
 ### What to prepare before the tutorial
 
-To be able to follow along the tutorial, you have two options:
+*More instructions to come soon. Please check back*
 
-1) You can use the free hosted version of MLDB: https://mldb.ai/#signup. Please create an account and try to launch an instance before the tutorial.
+To be able to follow along to the whole tutorial, please install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a **big** download so I recommend you don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website.
 
-2) Install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a **big** download so don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website. Please make sure you version of MLDB is activated and try to connect to it prior to the tutorial.
+Another option is to use the free hosted version of MLDB. You will be able to do parts of the tutorial, but not build a complete plugin.
 
-The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-2016
 
 ### Add your name here:
-* Munir Raza
+
 * Ashley Beattie
 * Atul Bhardwaj
 * Bhaag Marway
@@ -346,40 +250,15 @@ The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-
 * Jia Cheng Hu
 * Josh Morel
 * Joshua Weissbock
-* Luis Hernandez
 * Maryan H.
 * Matthew Mirvish
 * Myles Braithwaite
+* Rick Oliva
 * Riegie Jeyaranchen
 * Sai Wai Maung
 * Sam Bull
 * Liav Koren
+* Vince Lau
 * Da Kuang
 * Jon Deng
 * Steven Seguin 
-* Vince Lau
-* Girish Siruvani
-* Pranav Dobhal
-* Patrick Walls
-* Mark Jeromin
-* Andrei Fajardo
-* Rakesh Gohel
-* Davin Baragiotta
-* Dan Gale
-* Niladri Mohanty
-* David Dou
-* Rathusshan Kuganesan
-* Zak Semenov
-* Olivia Lin
-* Edward Shim
-* Abhinav Doomra
-* Alex Galea
-* Daniel Snider
-* Ahmed Khan
-* Robin Bandzar
-* Asad Ali
-* Raza Ali
-* Paul Mullins
-* Martin Hill
-* Ronan Cimadure
-* Shrey Mahendru
