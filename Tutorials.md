@@ -304,6 +304,7 @@ Run following command in terminal:
 * Asad Ali
 * Raza Ali
 * Tristan Boudreault
+* Yesh K
 
 ---
 
