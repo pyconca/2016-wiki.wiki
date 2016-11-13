@@ -304,6 +304,7 @@ Run following command in terminal:
 * Raza Ali
 * Tristan Boudreault
 * Yesh K
+* Dean Wang
 
 ---
 
