@@ -328,6 +328,8 @@ To be able to follow along the tutorial, you have two options:
 
 2) Install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a **big** download so don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website. Please make sure you version of MLDB is activated and try to connect to it prior to the tutorial.
 
+The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-2016
+
 ### Add your name here:
 * Munir Raza
 * Ashley Beattie
