@@ -235,6 +235,7 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Davin Baragiotta
 * Tristan Boudreault
 * Tudor Morosan (50th)
+* Renat Gataullin
 
 ---
 ## [-Sponsored- Building a web application for OCR (Optical Character Recognition) with CapitalOne](https://2016.pycon.ca/fr/schedule/501-capital-one/)
