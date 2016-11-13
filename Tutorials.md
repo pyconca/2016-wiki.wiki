@@ -305,6 +305,7 @@ Run following command in terminal:
 * Tristan Boudreault
 * Yesh K
 * Dean Wang
+* Riegie Jeyaranchen
 
 ---
 
