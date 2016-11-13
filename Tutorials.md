@@ -293,7 +293,6 @@ Run following command in terminal:
 * Davin Baragiotta
 * Brad Stimpson
 * Niladri Mohanty
-* Rick Oliva
 * Chee Won
 * Olivia Lin
 * Abhinav Doomra
@@ -347,7 +346,6 @@ The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-
 * Maryan H.
 * Matthew Mirvish
 * Myles Braithwaite
-* Rick Oliva
 * Riegie Jeyaranchen
 * Sai Wai Maung
 * Sam Bull
