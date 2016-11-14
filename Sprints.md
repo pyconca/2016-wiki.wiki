@@ -60,6 +60,16 @@ Learn more at https://waveapps.com/careers
  * pull code from older projects and make new generic module with Ensemble functionality
  * implement array-like element access and indexing
 
+
+# FinHackers!
+
+* [Project Link](https://finhackers.slack.com/): Use ML and Pandas with financial datasets
+* Main Contact: [Sprinter Lead](mailto:shabscan@gmail.com)
+* Interested in sprinting on FinHackers ? Add your name:
+* [Sprinter One](mailto:sprinterOne@mailinator.com)
+* Sprint tasks / Issues list: <https://quantopian.com/>
+
+
 # Your Project Name Here!
 
 * [Project Link](https://pycon.ca/)
