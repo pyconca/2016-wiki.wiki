@@ -102,13 +102,8 @@ Learn more at https://waveapps.com/careers
 * Interested in sprinting on this? Add your name:
  * Peter McCormick
 
-# Porting to Python 3
+# Kivy tutorial
 
-* [Supporting Python 3 book](http://python3porting.com/)
-* Links:
-  * [Python 3 WOS projects not ported](https://python3wos.appspot.com/)
-  * [Can I Use Python 3](https://caniusepython3.com/)
+* [Kivy](https://kivy.org/)
+  * [Pong Tutorial](https://kivy.org/docs/tutorials/pong.html)
 * Main Contact: [Dorian Pula](mailto:dorian.pula@gmail.com)
-* Interested in sprinting on This Project? Add your name:
- * [Sprinter One](mailto:sprinterone@mailinator.com)
-* Sprint tasks / issues list: <https://github.com/pyconca/2015-wiki/>
