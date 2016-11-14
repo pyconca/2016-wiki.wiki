@@ -229,13 +229,20 @@ Run following command in terminal:
 
 In this tutorial, we will build a real-time machine learning web app using Python and MLDB.ai. We will use MLDB's Tensorflow integration to use a deep learning model to embed images in a high dimensional conceptual space, and use that representation as features to do transfer learning. This will allow us to build a real-time image classification endpoint.
 
+### Companion repository
+
+The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-2016
+
+It contains a built version of the web app along with slides. Check it for when I post the screen cast of the talk within two weeks.
+
 ### What to prepare before the tutorial
 
-*More instructions to come soon. Please check back*
+To be able to follow along the tutorial, you have two options:
 
-To be able to follow along to the whole tutorial, please install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a **big** download so I recommend you don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website.
+1) You can use the free hosted version of MLDB: https://mldb.ai/#signup. Please create an account and try to launch an instance before the tutorial.
 
-Another option is to use the free hosted version of MLDB. You will be able to do parts of the tutorial, but not build a complete plugin.
+2) Install MLDB on your laptop. We provide a Docker image for Linux and VirtualBox OVAs for MacOs and Windows. Follow the instructions here to install a trial of MLDB Enterprise edition: https://docs.mldb.ai/doc/#builtin/Running.md.html#packages. It's a big download so don't wait to get it on the conference wifi. You'll also need a free activation code that you can get on the mldb.ai website. Please make sure you version of MLDB is activated and try to connect to it prior to the tutorial.
+
 
 
 ### Add your name here:
