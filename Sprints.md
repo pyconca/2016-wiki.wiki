@@ -105,7 +105,9 @@ Learn more at https://waveapps.com/careers
 # Porting to Python 3
 
 * [Supporting Python 3 book](http://python3porting.com/)
-* [Python 3 WOS projects not ported](https://python3wos.appspot.com/)
+* Links:
+  * [Python 3 WOS projects not ported](https://python3wos.appspot.com/)
+  * [Can I Use Python 3](https://caniusepython3.com/)
 * Main Contact: [Dorian Pula](mailto:dorian.pula@gmail.com)
 * Interested in sprinting on This Project? Add your name:
  * [Sprinter One](mailto:sprinterone@mailinator.com)
