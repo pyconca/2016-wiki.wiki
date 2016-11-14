@@ -44,6 +44,7 @@ Learn more at https://waveapps.com/careers
 * [A Talk given by Alex Tucker at Pycon Canada 2015](https://www.youtube.com/watch?v=e2ikLB1Ka3Q)
 * Main Contact: [Can Zhang](mailto:czhang@waveapps.com)
 * Interested in sprinting on This Project? Add your name:
+ * Mohit Gupta
  * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list:
  * Build a simple implementation of event sourcing
