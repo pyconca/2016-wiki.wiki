@@ -63,11 +63,11 @@ Learn more at https://waveapps.com/careers
 
 # FinHackers!
 
-* [Project Link](https://finhackers.slack.com/): Use ML and Pandas with financial datasets
+* [Project Link](https://quantopian.com/): Use ML and Pandas with financial datasets
 * Main Contact: [Sprinter Lead](mailto:shabscan@gmail.com)
 * Interested in sprinting on FinHackers ? Add your name:
-* [Sprinter One](mailto:sprinterOne@mailinator.com)
-* Sprint tasks / Issues list: <https://quantopian.com/>
+ * [Sprinter One](mailto:sprinterOne@mailinator.com)
+* Sprint tasks / Issues list: <https://finhackers.slack.com/>
 
 
 # Your Project Name Here!
