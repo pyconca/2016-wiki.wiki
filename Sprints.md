@@ -54,6 +54,7 @@ Learn more at https://waveapps.com/careers
  * Two current implementations are available [here](https://github.com/aerler/GeoPy/blob/master/src/geodata/base.py) and [here](https://github.com/aerler/HGS-Tools/blob/master/Python/hgsrun/hgs_ensemble.py)
 * Main Contact: [Andre R. Erler](mailto:A.R.Erler@gmail.com)
 * Interested in sprinting on This Project? Add your name:
+ * Munir Raza
  * [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list:
  * pull code from older projects and make new generic module with Ensemble functionality
