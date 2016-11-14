@@ -101,3 +101,11 @@ Learn more at https://waveapps.com/careers
 * Main Contact: [Peter McCormick](mailto:peter@pycon.ca)
 * Interested in sprinting on this? Add your name:
  * Peter McCormick
+
+# Porting to Python 3
+
+* [Project Link](https://pycon.ca/)
+* Main Contact: [Dorian Pula](mailto:dorian.pula@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+ * [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list: <https://github.com/pyconca/2015-wiki/>
