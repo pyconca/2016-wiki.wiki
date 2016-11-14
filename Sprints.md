@@ -82,6 +82,11 @@ Learn more at https://waveapps.com/careers
  * Fix bugs
  * Install/config help available!
 
+# Playing with Machine Learning Tools
+
+* Main Contact: [Mike Fletcher](mailto:mcfletch@vrplumber.com)
+* Main Focus: Build spike tests for learning algorithms based on biological base
+
 # Your Project Name Here!
 
 * [Project Link](https://pycon.ca/)
