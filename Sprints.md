@@ -70,6 +70,17 @@ Learn more at https://waveapps.com/careers
  * [Sprinter One](mailto:sprinterOne@mailinator.com)
 * Sprint tasks / Issues list: <https://finhackers.slack.com/>
 
+# GNU Mailman
+
+* [GNU Mailman Developer's Wiki](http://wiki.list.org/DEV/)
+* Main Contact: [Stephen Turnbull](mailto:turnbull.stephen.fw@u.tsukuba.ac.jp)
+* Interested in sprinting on This Project? Add your name:
+ * [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:
+ * See Mailman Wiki linked above
+ * Bug triage, especially Easy and New Developer tags
+ * Fix bugs
+ * Install/config help available!
 
 # Your Project Name Here!
 
