@@ -209,7 +209,6 @@ Run following command in terminal:
 * Chelsea Ma
 * Ibrahim Ahmed
 * Maryan H.
-* Raul S
 * Sai Wai Maung
 * Umar Ahmed
 * Jia Cheng Hu
