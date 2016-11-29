@@ -35,7 +35,6 @@ Attendees should also download the exercise data from the Ontario open data port
 * Jia Cheng Hu
 * Joel Babcock
 * Josh Morel
-* Mark Subryan
 * Maryan H.
 * Maxim Girbu
 * Melanie Maddix
@@ -150,7 +149,6 @@ See instructions at https://github.com/msukmanowsky/pyconca-2016-spark-tutorial.
 * Haris Bin Zahid
 * Jenny Midwinter
 * Josh Morel
-* Mark Subryan
 * Mary McDonald
 * Maryan H.
 * Melanie Maddix
