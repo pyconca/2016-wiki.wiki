@@ -229,8 +229,9 @@ In this tutorial, we will build a real-time machine learning web app using Pytho
 ### Companion repository
 
 The companion repo for this tutorial is here: https://github.com/mldbai/pyconca-2016
+Screencast of the tutorial: https://www.youtube.com/watch?v=CN5Vd_7iyYk
 
-It contains a built version of the web app along with slides. Check it for when I post the screen cast of the talk within two weeks.
+The repo contains a built version of the web app along with slides. 
 
 ### What to prepare before the tutorial
 
